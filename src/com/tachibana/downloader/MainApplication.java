@@ -24,8 +24,9 @@ public class MainApplication extends MultiDexApplication {
         DynamicColors.applyToActivitiesIfAvailable(this);
         CoreConfigurationBuilder coreConfigurationBuilder = new CoreConfigurationBuilder();
         coreConfigurationBuilder.withBuildConfigClass(BuildConfig.class).withReportFormat(StringFormat.JSON);
-        coreConfigurationBuilder.withPluginConfigurations(new MailSenderConfigurationBuilder().withEnabled(false).build());
-        coreConfigurationBuilder.withPluginConfigurations(new DialogConfigurationBuilder().withEnabled(false).withReportDialogClass(ErrorReportActivity.class).build());
+        coreConfigurationBuilder.withPluginConfigurations(
+                new MailSenderConfigurationBuilder().withMailTo("").withEnabled(false).build(),
+                new DialogConfigurationBuilder().withEnabled(false).withReportDialogClass(ErrorReportActivity.class).build());
         if (Thread.getDefaultUncaughtExceptionHandler() == null) {
             Thread.setDefaultUncaughtExceptionHandler(new Thread.UncaughtExceptionHandler() { // from class: com.tachibana.downloader.MainApplication$$ExternalSyntheticLambda0
                 @Override // java.lang.Thread.UncaughtExceptionHandler
@@ -35,7 +36,11 @@ public class MainApplication extends MultiDexApplication {
             });
         }
         dumpAndPurgeAcraReports();
-        ACRA.init(this, coreConfigurationBuilder);
+        try {
+            ACRA.init(this, coreConfigurationBuilder);
+        } catch (Throwable th) {
+            Log.w(TAG, "ACRA init failed: " + Log.getStackTraceString(th));
+        }
         final Thread.UncaughtExceptionHandler acraHandler = Thread.getDefaultUncaughtExceptionHandler();
         Thread.setDefaultUncaughtExceptionHandler(new Thread.UncaughtExceptionHandler() { // from class: com.tachibana.downloader.MainApplication.1
             @Override // java.lang.Thread.UncaughtExceptionHandler

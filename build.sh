@@ -55,7 +55,7 @@ echo "== bt:    $BT"; echo "== jar:   $AJ"; echo "== ks:    $KS"
 $BT/aapt2 compile --dir res -o $OUT/res.zip
 $BT/aapt2 link -I $AJ --manifest AndroidManifest.xml --java $OUT/gen \
   --min-sdk-version 21 --target-sdk-version 36 \
-  --version-code 19 --version-name 2.2 \
+  --version-code 20 --version-name 2.2.1 \
   --stable-ids stable-ids.txt --emit-ids $OUT/emitted-ids.txt \
   -o $OUT/base.apk $OUT/res.zip
 
@@ -178,15 +178,15 @@ fi
 $BT/zipalign -p -f 4 $OUT/unsigned.apk $OUT/aligned.apk
 $BT/apksigner sign --ks $KS --ks-pass pass:android --key-pass pass:android \
   --ks-key-alias androiddebugkey --v1-signing-enabled true --v2-signing-enabled true \
-  --out $OUT/DM-2.2.apk $OUT/aligned.apk
-$BT/apksigner verify --print-certs $OUT/DM-2.2.apk | head -5
-ls -l $OUT/DM-2.2.apk
+  --out $OUT/DM-2.2.1.apk $OUT/aligned.apk
+$BT/apksigner verify --print-certs $OUT/DM-2.2.1.apk | head -5
+ls -l $OUT/DM-2.2.1.apk
 
 # 5. Проверка готового APK: в нашем classes.dex нет org/acra/**, библиотечный dex
 #    содержит ACRA целиком (включая CoreConfiguration.getSharedPreferencesName),
 #    все обращения нашего кода к org/acra/** разрешаются в dex.
-python3 tools/verify_acra.py $OUT/DM-2.2.apk "$BT/dexdump" \
+python3 tools/verify_acra.py $OUT/DM-2.2.1.apk "$BT/dexdump" \
   cplibs/acra-core-5.9.7-classes.jar cplibs/acra-dialog-5.9.7-classes.jar \
   cplibs/acra-mail-5.9.7-classes.jar
 
-echo "OK: $OUT/DM-2.2.apk"
+echo "OK: $OUT/DM-2.2.1.apk"
