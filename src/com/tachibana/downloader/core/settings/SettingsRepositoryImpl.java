@@ -34,7 +34,7 @@ public class SettingsRepositoryImpl implements SettingsRepository {
         static final boolean browserDoNotTrack = true;
         static final boolean browserEnableCaching = true;
         static final boolean browserEnableCookies = true;
-        static final boolean browserHideMenuIcon = false;
+        static final boolean browserHideMenuIcon = true;
         static final boolean browserLauncherIcon = false;
         static final String browserSearchEngine = "https://duckduckgo.com/?q={searchTerms}";
         static final String browserStartPage = "https://duckduckgo.com";
@@ -526,7 +526,7 @@ public class SettingsRepositoryImpl implements SettingsRepository {
 
     @Override // com.tachibana.downloader.core.settings.SettingsRepository
     public boolean browserHideMenuIcon() {
-        return this.pref.getBoolean(this.appContext.getString(R.string.pref_key_browser_hide_menu_icon), false);
+        return this.pref.getBoolean(this.appContext.getString(R.string.pref_key_browser_hide_menu_icon), true);
     }
 
     @Override // com.tachibana.downloader.core.settings.SettingsRepository
