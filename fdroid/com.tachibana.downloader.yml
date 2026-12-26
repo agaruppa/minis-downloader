@@ -28,7 +28,10 @@ Builds:
   - versionName: 2.2
     versionCode: 19
     commit: c04b18f5e34173e1cb7581fe5ad60589a66ce7bf
+  - versionName: "2.2.1"
+    versionCode: 20
+    commit: bc3818f0dd764d19527e3c88b247661b57317766
 AutoUpdateMode: Version
 UpdateCheckMode: Tags ^v[0-9]+\.[0-9]+(\.[0-9]+)?$
-CurrentVersion: 2.2
-CurrentVersionCode: 19
+CurrentVersion: "2.2.1"
+CurrentVersionCode: 20
