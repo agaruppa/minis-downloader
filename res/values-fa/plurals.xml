@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="browser_bookmark_delete_failed">
+        <item quantity="one">حذف نشانک شکست خورد</item>
+        <item quantity="other">حذف نشانک‌ها ناموفق بود</item>
+    </plurals>
+    <plurals name="browser_bookmark_deleted">
+        <item quantity="one">نشانک حذف شد</item>
+        <item quantity="other">نشانک‌ها حذف شدند</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d اعلان جدید</item>
+        <item quantity="other">%d اعلان جدید</item>
+    </plurals>
+    <plurals name="unable_sharing">
+        <item quantity="one">نمی‌توان این پرونده را هم‌رسانی کرد.</item>
+        <item quantity="other">نمی‌توان این پرونده‌ها را هم‌رسانی کرد.</item>
+    </plurals>
+</resources>

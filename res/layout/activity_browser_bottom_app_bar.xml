@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/coordinator_layout"
+    android:tag="layout/activity_browser_bottom_app_bar_0"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <WebView
+        android:id="@+id/web_view"
+        android:focusable="true"
+        android:focusableInTouchMode="true"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginBottom="?attr/actionBarSize"/>
+    <com.google.android.material.appbar.AppBarLayout
+        android:layout_gravity="bottom"
+        android:id="@+id/bottom_bar"
+        android:tag="binding_1"
+        android:background="?attr/toolbarColor"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <include
+            android:id="@+id/progress"
+            layout="@layout/browser_progress_bar"/>
+        <androidx.appcompat.widget.Toolbar
+            android:theme="@style/ThemeOverlay.MaterialComponents.ActionBar"
+            android:id="@+id/toolbar"
+            android:tag="binding_2"
+            android:background="?attr/toolbarColor"
+            android:focusable="true"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:transitionName="actionBar"
+            app:layout_scrollFlags="enterAlways|scroll"
+            app:popupTheme="?attr/popupTheme">
+            <include
+                android:id="@+id/address_bar"
+                layout="@layout/browser_address_bar"/>
+        </androidx.appcompat.widget.Toolbar>
+    </com.google.android.material.appbar.AppBarLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

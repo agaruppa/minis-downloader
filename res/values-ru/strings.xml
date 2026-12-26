@@ -1,0 +1,538 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="Default">По умолчанию</string>
+    <string name="abc_action_bar_home_description">Перейти на главный экран</string>
+    <string name="abc_action_bar_up_description">Перейти вверх</string>
+    <string name="abc_action_menu_overflow_description">Ещё</string>
+    <string name="abc_action_mode_done">Готово</string>
+    <string name="abc_activity_chooser_view_see_all">Показать все</string>
+    <string name="abc_activitychooserview_choose_application">Выберите приложение</string>
+    <string name="abc_capital_off">ВЫКЛ</string>
+    <string name="abc_capital_on">ВКЛ</string>
+    <string name="abc_menu_alt_shortcut_label">Alt +</string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl +</string>
+    <string name="abc_menu_delete_shortcut_label">Delete</string>
+    <string name="abc_menu_enter_shortcut_label">Ввод</string>
+    <string name="abc_menu_function_shortcut_label">Fn +</string>
+    <string name="abc_menu_meta_shortcut_label">Meta +</string>
+    <string name="abc_menu_shift_shortcut_label">Shift +</string>
+    <string name="abc_menu_space_shortcut_label">Пробел</string>
+    <string name="abc_menu_sym_shortcut_label">Sym +</string>
+    <string name="abc_prepend_shortcut_label">Меню +</string>
+    <string name="abc_search_hint">Введите запрос</string>
+    <string name="abc_searchview_description_clear">Удалить запрос</string>
+    <string name="abc_searchview_description_query">Поисковый запрос</string>
+    <string name="abc_searchview_description_search">Поиск</string>
+    <string name="abc_searchview_description_submit">Отправить запрос</string>
+    <string name="abc_searchview_description_voice">Голосовой поиск</string>
+    <string name="abc_shareactionprovider_share_with">Поделиться с помощью</string>
+    <string name="abc_shareactionprovider_share_with_application">Поделиться с помощью %s</string>
+    <string name="abc_toolbar_collapse_description">Свернуть</string>
+    <string name="about">О программе</string>
+    <string name="about_description">Minis Downloader (DM) — свободный менеджер загрузок для Android из набора Minis App Suite (agaruppa). Поддерживает многопоточную загрузку, SAF-хранилище и удалённое управление ИИ-агентами через MCP (локальный HTTP JSON API на 127.0.0.1 с Bearer-токеном).&lt;br&gt;&lt;br&gt;Свободное ПО под лицензией &lt;a href=https://www.gnu.org/licenses/gpl-3.0.html&gt;GNU GPLv3&lt;/a&gt;, основано на Download Navi (GPLv3). Исходный код: github.com/agaruppa/minis-downloader</string>
+    <string name="about_title">О программе</string>
+    <string name="add">Добавить</string>
+    <string name="add_dialog_checksum_description">MD5, SHA-256</string>
+    <string name="add_download">Добавить загрузку</string>
+    <string name="add_download_error_invalid_url">Невозможно добавить загрузку: неверный URL</string>
+    <string name="all">Все</string>
+    <string name="app_error_occurred">В приложении произошла ошибка. Вы можете отправить отчёт разработчикам</string>
+    <string name="app_name">Minis Downloader</string>
+    <string name="app_running_in_the_background">DM запущен в фоне</string>
+    <string name="apply">Применить</string>
+    <string name="applying_params_error_title">Ошибка применения параметров для %1$s</string>
+    <string name="applying_params_for_downloads">Применение параметров для загрузок</string>
+    <string name="applying_params_title">Применение параметров</string>
+    <string name="battery_optimization">Экономия батареи</string>
+    <string name="bookmarks_list_empty">Нет закладок</string>
+    <string name="bottomsheet_action_collapse">Свернуть нижний экран</string>
+    <string name="bottomsheet_action_expand">Развернуть нижний экран</string>
+    <string name="bottomsheet_action_expand_halfway">Развернуть наполовину</string>
+    <string name="bottomsheet_drag_handle_clicked">Двойное нажатие на маркер перемещения</string>
+    <string name="bottomsheet_drag_handle_content_description">Маркер перемещения</string>
+    <string name="browser">Браузер</string>
+    <string name="browser_add_bookmark">Добавить закладку</string>
+    <string name="browser_address_bar_hint">Введите адрес или запрос</string>
+    <string name="browser_app">DM Браузер</string>
+    <string name="browser_back_pressed">Нажмите ещё раз, чтобы закрыть</string>
+    <string name="browser_bookmark_add_failed">Не удалось добавить закладку</string>
+    <string name="browser_bookmark_added">Закладка добавлена</string>
+    <string name="browser_bookmark_change_failed">Не удалось изменить закладку</string>
+    <string name="browser_bookmark_edit_menu">Изменить</string>
+    <string name="browser_bookmark_error_empty_name">Пожалуйста, введите имя</string>
+    <string name="browser_bookmark_error_empty_url">Пожалуйста, введите URL</string>
+    <string name="browser_bookmark_name">Имя</string>
+    <string name="browser_bookmark_url">URL</string>
+    <string name="browser_bookmarks">Закладки</string>
+    <string name="browser_copy_link">Скопировать ссылку</string>
+    <string name="browser_desktop_version">Версия для ПК</string>
+    <string name="browser_download_from_link">Скачать</string>
+    <string name="browser_edit_bookmark">Изменить закладку</string>
+    <string name="browser_forward_arrow">Вперёд</string>
+    <string name="browser_secure_connection">Защищённое соединение</string>
+    <string name="calculate">Вычислить</string>
+    <string name="cancel">Отменить</string>
+    <string name="character_counter_content_description">Введено символов: %1$d из %2$d</string>
+    <string name="character_counter_overflowed_content_description">Превышено ограничение на количество символов (%1$d из %2$d)</string>
+    <string name="checksum">Контрольная сумма</string>
+    <string name="clear_text_end_icon_content_description">Очистить текстовое поле</string>
+    <string name="clipboard">Буфер обмена</string>
+    <string name="close">Закрыть</string>
+    <string name="close_navigation_drawer">Закрыть панель навигации</string>
+    <string name="connect">Соединить</string>
+    <string name="control_notification_channel">Контрольный сервер</string>
+    <string name="control_notification_title">Удалённое управление включено</string>
+    <string name="copy">Копировать</string>
+    <string name="cpv_custom">Особый</string>
+    <string name="cpv_default_title">Выберите цвет</string>
+    <string name="cpv_presets">Предустановки</string>
+    <string name="cpv_select">Выбрать</string>
+    <string name="cpv_transparency">Прозрачность</string>
+    <string name="delete">Удалить</string>
+    <string name="delete_selected_download">Удалить выбранную загрузку? Эта операция не может быть отменена</string>
+    <string name="delete_selected_downloads">Удалить выбранные загрузки? Эта операция не может быть отменена</string>
+    <string name="delete_with_downloaded_file">Удалить вместе с загруженным файлом</string>
+    <string name="deleting">Удаление</string>
+    <string name="detail_date_added">Дата добавления</string>
+    <string name="detail_downloaded">Загружено</string>
+    <string name="detail_downloaded_format">%1$s/%2$s (%3$d%%)</string>
+    <string name="detail_md5_hash_sum">MD5</string>
+    <string name="detail_pieces">Частей</string>
+    <string name="detail_sha256_hash_sum">SHA-256</string>
+    <string name="detail_user_agent">User agent</string>
+    <string name="device_does_not_support_this_feature">Ваше устройство не поддерживает данную функцию</string>
+    <string name="dialog_add_user_agent_title">Добавить user agent</string>
+    <string name="dialog_new_folder_title">Новая папка</string>
+    <string name="dir_chooser_title">Выбор папки</string>
+    <string name="disable">Отключить</string>
+    <string name="disable_battery_optimization_summary">Для корректной работы в фоне, необходимо отключить экономию батареи в настройках батареи.</string>
+    <string name="download_advanced">Дополнительно</string>
+    <string name="download_description">Описание</string>
+    <string name="download_details">Подробности</string>
+    <string name="download_error_empty_link">Пожалуйста, введите ссылку</string>
+    <string name="download_error_empty_name">Пожалуйста, введите имя</string>
+    <string name="download_error_name_is_not_correct">Правильное имя \"%1$s\"</string>
+    <string name="download_error_no_enough_free_space">Недостаточно свободного места: свободно %1$s, но размер файла %2$s</string>
+    <string name="download_error_notify_title">Ошибка загрузки</string>
+    <string name="download_finished_notify">Загрузка завершена</string>
+    <string name="download_finished_template">%1$s • %2$s</string>
+    <string name="download_in_queue_ticker_notify">%1$s в очереди</string>
+    <string name="download_link">Ссылка</string>
+    <string name="download_list_empty">Нет загрузок</string>
+    <string name="download_list_empty_hint">Нажмите «+», чтобы добавить загрузку</string>
+    <string name="download_name">Имя</string>
+    <string name="download_pieces_number_title">Количество частей</string>
+    <string name="download_queued_progress_template">%1$s/%2$s • %3$s • %4$s/с</string>
+    <string name="download_queued_template">%1$s/%2$s • %3$s</string>
+    <string name="download_retry">Повтор</string>
+    <string name="download_running">В ходе выполнения</string>
+    <string name="download_size">Размер: %1$s</string>
+    <string name="download_ticker_notify">Загрузка %1$s</string>
+    <string name="download_user_agent">User agent</string>
+    <string name="downloading_metadata">Загрузка метаданных</string>
+    <string name="drawer_category">Категория</string>
+    <string name="drawer_category_apk">APK</string>
+    <string name="drawer_category_archives">Архивы</string>
+    <string name="drawer_category_audio">Аудио</string>
+    <string name="drawer_category_documents">Документы</string>
+    <string name="drawer_category_images">Изображения</string>
+    <string name="drawer_category_others">Остальные</string>
+    <string name="drawer_category_video">Видео</string>
+    <string name="drawer_date_added">Дата добавления</string>
+    <string name="drawer_date_added_month">Месяц</string>
+    <string name="drawer_date_added_today">Сегодня</string>
+    <string name="drawer_date_added_week">Неделя</string>
+    <string name="drawer_date_added_year">Год</string>
+    <string name="drawer_date_added_yesterday">Вчера</string>
+    <string name="drawer_sorting">Сортировка</string>
+    <string name="drawer_sorting_category">Категория</string>
+    <string name="drawer_sorting_date_added">Дата добавления</string>
+    <string name="drawer_sorting_name">Имя</string>
+    <string name="drawer_sorting_no_sorting">Нет сортировки</string>
+    <string name="drawer_sorting_size">Размер</string>
+    <string name="drawer_status">Статус</string>
+    <string name="drawer_status_running">Запущен</string>
+    <string name="drawer_status_stopped">Остановлен</string>
+    <string name="elapsed_time_format_d_h_mm">%1$d д. %2$d ч. %3$d м</string>
+    <string name="elapsed_time_format_h_mm_ss">%1$d ч. %2$d м. %3$d с</string>
+    <string name="elapsed_time_format_mm_ss">%1$d м. %2$d с</string>
+    <string name="elapsed_time_format_ss">%1$d с</string>
+    <string name="error">Ошибка</string>
+    <string name="error_comment_prompt">Вы можете добавить дополнительную информацию и комментарии:</string>
+    <string name="error_dialog_new_folder">Невозможно создать новую папку</string>
+    <string name="error_file_exists">Файл уже существует. Замени это?</string>
+    <string name="error_icon_content_description">Ошибка</string>
+    <string name="error_invalid_checksum">Неверная контрольная сумма</string>
+    <string name="error_open_dir">Невозможно открыть папку</string>
+    <string name="error_template">Ошибка: %1$s</string>
+    <string name="error_verify_checksum">Неверная контрольная сумма файла</string>
+    <string name="expand_button_title">Дополнительно</string>
+    <string name="exposed_dropdown_menu_content_description">Показать раскрывающееся меню</string>
+    <string name="fetch_error_default_fmt">Ошибка: %1$s</string>
+    <string name="fetch_error_http_response">Ошибка: сервер вернул код HTTP %1$d</string>
+    <string name="fetch_error_invalid_url">Неверный URL: %1$s</string>
+    <string name="fetch_error_io">Ошибка ввода/вывода: %1$s</string>
+    <string name="fetch_error_network_disconnected">сеть отключена</string>
+    <string name="file">Файл</string>
+    <string name="file_chooser_title">Выбор файла</string>
+    <string name="file_name">Имя файла</string>
+    <string name="file_name_is_empty">Имя файла не может быть пустым</string>
+    <string name="file_not_available">файл недоступен!</string>
+    <string name="finished">Загружен</string>
+    <string name="folder">Папка</string>
+    <string name="foreground_notification">Уведомление переднего плана</string>
+    <string name="fragment_title_completed">Завершённые</string>
+    <string name="fragment_title_queued">В очереди</string>
+    <string name="home_directory">Домой</string>
+    <string name="icon_content_description">Значок диалогового окна</string>
+    <string name="item_view_role_description">Вкладка</string>
+    <string name="material_clock_toggle_content_description">Выберите AM (до полудня) или PM (после полудня)</string>
+    <string name="material_hour_24h_suffix">%1$s ч.</string>
+    <string name="material_hour_selection">Выберите час</string>
+    <string name="material_hour_suffix">%1$s ч.</string>
+    <string name="material_minute_selection">Выберите минуты</string>
+    <string name="material_minute_suffix">%1$s мин.</string>
+    <string name="material_timepicker_am">AM</string>
+    <string name="material_timepicker_clock_mode_description">Чтобы ввести время, перейдите в режим часов.</string>
+    <string name="material_timepicker_hour">Час</string>
+    <string name="material_timepicker_minute">Минуты</string>
+    <string name="material_timepicker_pm">PM</string>
+    <string name="material_timepicker_select_time">Выбор времени</string>
+    <string name="material_timepicker_text_input_mode_description">Чтобы ввести время, перейдите в режим ввода текста.</string>
+    <string name="menu">Меню</string>
+    <string name="more_details">Подробнее</string>
+    <string name="move_file_error">Не удалось перместить файл</string>
+    <string name="move_file_error_already_exists">Не удалось переместить файл: уже существует</string>
+    <string name="mtrl_badge_numberless_content_description">Новое уведомление</string>
+    <string name="mtrl_chip_close_icon_content_description">Удалить \"%1$s\"</string>
+    <string name="mtrl_exceed_max_badge_number_content_description">Новых уведомлений больше %1$d</string>
+    <string name="mtrl_picker_a11y_next_month">Перейти к следующему месяцу</string>
+    <string name="mtrl_picker_a11y_prev_month">Перейти к предыдущему месяцу</string>
+    <string name="mtrl_picker_announce_current_selection">Выбранный элемент: %1$s</string>
+    <string name="mtrl_picker_cancel">Отмена</string>
+    <string name="mtrl_picker_confirm">ОК</string>
+    <string name="mtrl_picker_date_header_selected">%1$s</string>
+    <string name="mtrl_picker_date_header_title">Выберите дату</string>
+    <string name="mtrl_picker_date_header_unselected">Выбранная дата</string>
+    <string name="mtrl_picker_day_of_week_column_header">Столбец со днями недели: %1$s</string>
+    <string name="mtrl_picker_invalid_format">Недействительный формат.</string>
+    <string name="mtrl_picker_invalid_format_example">Пример: %1$s</string>
+    <string name="mtrl_picker_invalid_format_use">Используйте: %1$s</string>
+    <string name="mtrl_picker_invalid_range">Недопустимый диапазон.</string>
+    <string name="mtrl_picker_navigate_to_year_description">Перейти к %1$s году</string>
+    <string name="mtrl_picker_out_of_range">Вне диапазона: %1$s</string>
+    <string name="mtrl_picker_range_header_only_end_selected">Дата начала – %1$s</string>
+    <string name="mtrl_picker_range_header_only_start_selected">%1$s – дата окончания</string>
+    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
+    <string name="mtrl_picker_range_header_title">Выберите диапазон дат</string>
+    <string name="mtrl_picker_range_header_unselected">Дата начала – дата окончания</string>
+    <string name="mtrl_picker_save">Сохранить</string>
+    <string name="mtrl_picker_text_input_date_hint">Дата</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">Дата окончания</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">Дата начала</string>
+    <string name="mtrl_picker_text_input_day_abbr">д</string>
+    <string name="mtrl_picker_text_input_month_abbr">м</string>
+    <string name="mtrl_picker_text_input_year_abbr">г</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">Перейти в режим выбора дней</string>
+    <string name="mtrl_picker_toggle_to_day_selection">Нажмите, чтобы перейти к выбору дня</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">Перейти в режим ввода текста</string>
+    <string name="mtrl_picker_toggle_to_year_selection">Нажмите, чтобы перейти к выбору года</string>
+    <string name="mtrl_timepicker_cancel">Отмена</string>
+    <string name="mtrl_timepicker_confirm">ОК</string>
+    <string name="no">Нет</string>
+    <string name="not_available">Н/Д</string>
+    <string name="not_set">Не указано</string>
+    <string name="ok">ОК</string>
+    <string name="open_navigation_drawer">Открыть панель навигации</string>
+    <string name="open_using">Открыть с помощью</string>
+    <string name="partial_download_not_supported">Эта загрузка не поддерживает паузу и загрузку по частям</string>
+    <string name="password_toggle_content_description">Показать пароль</string>
+    <string name="path">Путь</string>
+    <string name="pause">Пауза</string>
+    <string name="pause_all">Приостановить все</string>
+    <string name="pending">В ожидании</string>
+    <string name="perm_denied_title">Разрешение отклонено</string>
+    <string name="perm_denied_warning">Без этого разрешения приложение не может сохранять файлы в памяти на некоторых устройствах и версиях Android. Приложение не будет работать должным образом. Вы уверены, что хотите запретить это разрешение?</string>
+    <string name="permission_denied">Доступ запрещён</string>
+    <string name="pref_auto_connect_summary">Автоматическое соединение при открытии диалога добавления</string>
+    <string name="pref_auto_connect_title">Автоматическое соединение</string>
+    <string name="pref_autostart_summary">Запускать приложение после включения устройства и запускать загрузки, если они не были приостановлены вручную</string>
+    <string name="pref_autostart_title">Автозапуск</string>
+    <string name="pref_battery_control_summary">Загрузки будут приостановлены, если уровень заряда аккумулятора опуститься ниже %1$d%%. Ограничение не действует во время зарядки</string>
+    <string name="pref_battery_control_title">Контроль заряда аккумулятора</string>
+    <string name="pref_browser_allow_java_script_title">Разрешить JavaScript</string>
+    <string name="pref_browser_allow_popup_windows_title">Разрешить всплывающие окна</string>
+    <string name="pref_browser_bottom_address_bar_summary">Адресная строка будет расположена внизу экрана</string>
+    <string name="pref_browser_bottom_address_bar_title">Адресная строка внизу</string>
+    <string name="pref_browser_cache_category">Кеш</string>
+    <string name="pref_browser_clear_cache_done">Кеш очищен</string>
+    <string name="pref_browser_clear_cache_title">Очистить кеш</string>
+    <string name="pref_browser_cookies_category">Файлы cookies</string>
+    <string name="pref_browser_delete_cookies_done">Удалены все файлы cookie</string>
+    <string name="pref_browser_delete_cookies_title">Удалить cookies</string>
+    <string name="pref_browser_disable_from_system_summary">Браузер не будет доступен для открытия ссылок</string>
+    <string name="pref_browser_disable_from_system_title">Отключить браузер из системы</string>
+    <string name="pref_browser_do_not_track_summary">Отправлять запросы “Не отслеживать” на веб-сайты, которые вы посещаете</string>
+    <string name="pref_browser_do_not_track_title">Не отслеживать</string>
+    <string name="pref_browser_enable_caching_title">Включить кеширование</string>
+    <string name="pref_browser_enable_cookies_title">Включить cookies</string>
+    <string name="pref_browser_hide_menu_icon_summary">Скрыть иконку браузера из меню главного экрана</string>
+    <string name="pref_browser_hide_menu_icon_title">Скрыть иконку из меню</string>
+    <string name="pref_browser_launcher_icon_title">Иконка браузера в лаунчере</string>
+    <string name="pref_browser_search_engine_title">Поисковая система</string>
+    <string name="pref_browser_start_page_title">Домашняя страница</string>
+    <string name="pref_control_copy_token">Скопировать</string>
+    <string name="pref_control_enabled_summary">Локальный HTTP-JSON доступ на 127.0.0.1, работает без открытого UI</string>
+    <string name="pref_control_enabled_title">Включить контрольный сервер</string>
+    <string name="pref_control_port_dialog_msg">Порт локального контрольного сервера (1024-65535)</string>
+    <string name="pref_control_port_title">Порт</string>
+    <string name="pref_control_regenerate_token_confirm">Создать новый токен? Приложения со старым токеном потеряют доступ.</string>
+    <string name="pref_control_regenerate_token_done">Новый токен создан</string>
+    <string name="pref_control_regenerate_token_summary">Старый токен перестанет работать</string>
+    <string name="pref_control_regenerate_token_title">Перегенерировать токен</string>
+    <string name="pref_control_token_copied">Токен скопирован</string>
+    <string name="pref_control_token_summary">Нажмите, чтобы показать и скопировать</string>
+    <string name="pref_control_token_title">Токен доступа</string>
+    <string name="pref_cpu_do_not_sleep_summary">Включение этой опции увеличит использование батареи. Используйте её, если скорость загрузки снижается, когда экран выключен</string>
+    <string name="pref_cpu_do_not_sleep_title">Не давать спать процессору</string>
+    <string name="pref_custom_battery_control_dialog_summary">Установка нестандартного уровня заряда аккумулятора для приложения будет отрицательно сказываться на времени автономной работы во время загрузки. Вы действительно хотите включить это?</string>
+    <string name="pref_custom_battery_control_summary">Устанавливает процент для приостановки загрузки, если заряд аккумулятора опустится ниже заданного порога. Включение этого параметра будет игнорировать порог по умолчанию %1$d%%</string>
+    <string name="pref_custom_battery_control_title">Заданный процент аккумулятора</string>
+    <string name="pref_custom_battery_control_value_title">Процент контроля аккумулятора</string>
+    <string name="pref_delete_file_if_error_title">Удалить файл, если произошла ошибка</string>
+    <string name="pref_download_only_when_charging_summary">Если включено, загрузка будет только во время зарядки. Все загрузки будут приостановлены, если устройство не заряжается</string>
+    <string name="pref_download_only_when_charging_title">Загрузка только во время зарядки</string>
+    <string name="pref_enable_roaming_summary">Скачивать только если устройство не в роуминге</string>
+    <string name="pref_enable_roaming_title">Включить роуминг</string>
+    <string name="pref_finish_notify_title">Уведомление о завершении скачивания</string>
+    <string name="pref_header_appearance">Внешний вид</string>
+    <string name="pref_header_behavior">Поведение</string>
+    <string name="pref_header_browser">Браузер</string>
+    <string name="pref_header_limitations">Ограничения</string>
+    <string name="pref_header_remote_control">Удалённое управление</string>
+    <string name="pref_header_storage">Хранилище</string>
+    <string name="pref_key_control_enabled">control_enabled</string>
+    <string name="pref_key_control_port">control_port</string>
+    <string name="pref_key_control_regenerate_token">control_regenerate_token</string>
+    <string name="pref_key_control_token">control_token</string>
+    <string name="pref_led_indicator_color_notify_title">Цвет LED индикатора</string>
+    <string name="pref_led_indicator_notify_title">LED индикатор</string>
+    <string name="pref_max_active_downloads_title">Максимум активных загрузок</string>
+    <string name="pref_max_download_retries_dialog_msg">0 - без попыток</string>
+    <string name="pref_max_download_retries_title">Максимальное количество попыток загрузки</string>
+    <string name="pref_move_after_download_in_title">Перемещать после загрузки в</string>
+    <string name="pref_move_after_download_title">Перемещать после загрузки</string>
+    <string name="pref_notification_category">Настройки уведомлений</string>
+    <string name="pref_notify_sound_title">Звук уведомления</string>
+    <string name="pref_pending_notify_title">Уведомление об ожидании скачивания</string>
+    <string name="pref_play_sound_notify_title">Проигрывать звук</string>
+    <string name="pref_power_management_category">Управление питанием</string>
+    <string name="pref_preallocate_disk_space_summary">Доступно для Android 5.0 Lollipop и выше</string>
+    <string name="pref_preallocate_disk_space_title">Предварительно выделить место на диске для файла</string>
+    <string name="pref_progress_notify_title">Уведомление скачивания</string>
+    <string name="pref_replace_duplicate_downloads_summary">Заменить дубликаты загрузок (с тем же URL) при добавлении, которые уже есть в списке</string>
+    <string name="pref_replace_duplicate_downloads_title">Заменит дубликаты загрузок</string>
+    <string name="pref_save_downloads_in_title">Сохранять загрузки в</string>
+    <string name="pref_speed_limit_dialog_hint">Установите скорость в КиБ/с (0 - безлимитная)</string>
+    <string name="pref_speed_limit_title">Ограничение скорости для одной части</string>
+    <string name="pref_theme_category">Настройки темы</string>
+    <string name="pref_theme_entries_0">Светлая</string>
+    <string name="pref_theme_entries_1">Тёмная</string>
+    <string name="pref_theme_entries_2">Чёрная</string>
+    <string name="pref_theme_entries_3">Системная</string>
+    <string name="pref_theme_system_value">3</string>
+    <string name="pref_theme_title">Тема</string>
+    <string name="pref_timeout_summary">Количество миллисекунд ожидания до превышения времени ожидания соединения. Ноль интерпретируется как бесконечный тайм-аут</string>
+    <string name="pref_timeout_title">Тайм-аут</string>
+    <string name="pref_umnetered_connections_only_summary">Загрузка только через безлимитные соединения (например, Wi-Fi или Ethernet)</string>
+    <string name="pref_umnetered_connections_only_title">Только безлимитные соединения</string>
+    <string name="pref_vibration_notify_title">Вибросигнал</string>
+    <string name="preference_copied">Текст \"%1$s\" скопирован в буфер обмена</string>
+    <string name="redownload">Скачать заново</string>
+    <string name="referer_description">%1$s заголовок</string>
+    <string name="replace_file">Заменить файл</string>
+    <string name="report">Сообщить</string>
+    <string name="resume">Возобновить</string>
+    <string name="resume_all">Возобновить все</string>
+    <string name="save_file">Сохранить файл</string>
+    <string name="search">Поиск</string>
+    <string name="search_menu_title">Поиск</string>
+    <string name="select_all">Выбрать всё</string>
+    <string name="select_folder_to_save">Выберите папку для сохранения</string>
+    <string name="send_text_to_clipboard">Копировать</string>
+    <string name="settings">Настройки</string>
+    <string name="share">Поделиться</string>
+    <string name="share_url">Поделиться URL</string>
+    <string name="share_via">Поделиться с помощью</string>
+    <string name="shutdown">Выход</string>
+    <string name="status_bar_notification_info_overflow">&gt;999</string>
+    <string name="stop">Остановить</string>
+    <string name="stopped">Остановлен</string>
+    <string name="storage_free_space">Свободно: %1$s</string>
+    <string name="summary_collapsed_preference_list">%1$s, %2$s</string>
+    <string name="system_file_manager_not_found">Системный файловый менеджер не найден</string>
+    <string name="system_manager">Системный менеджер</string>
+    <string name="text_copied_to_clipboard">Текст скопирован в буфер обмена</string>
+    <string name="theme_settings_apply_after_reboot">Настройки темы будут применены после перезапуска приложения</string>
+    <string name="unable_to_create_file">Невозможно создать файл. Пожалуйста, попробуйте выбрать другую папку</string>
+    <string name="unable_to_open_folder">Невозможно открыть выбранную папку. Пожалуйста, попробуйте выбрать другую папку</string>
+    <string name="uncompress_archive">Распаковать архив</string>
+    <string name="uncompress_archive_error">Не удалось распаковать архив</string>
+    <string name="uncompress_archive_error_unknown_type">Не удалось распаковать архив: неизвестный тип или повреждённый файл</string>
+    <string name="unmetered_connections_only">Только безлимитные соединения</string>
+    <string name="v7_preference_off">ВЫКЛ.</string>
+    <string name="v7_preference_on">ВКЛ.</string>
+    <string name="verify">Проверить</string>
+    <string name="waiting_for_network">Ожидание сети</string>
+    <string name="waiting_for_retry">Ожидание повторной попытки</string>
+    <string name="warning">Предупреждение</string>
+    <string name="webview_is_required">Для работы требуется WebView</string>
+    <string name="yes">Да</string>
+    <string name="saf_folder_choose">Выбрать папку</string>
+    <string name="saf_folder_dialog_message">DM сохраняет загрузки только в выбранную вами папку. Доступ ко всем файлам не нужен.</string>
+    <string name="saf_folder_dialog_title">Папка для загрузок</string>
+    <string name="saf_folder_later">Позже</string>
+    <string name="saf_folder_no_access">Нет доступа к папке %1$s. Выберите папку заново.</string>
+    <string name="saf_folder_none">Папка не выбрана</string>
+    <string name="saf_folder_reset_done">Выбор папки сброшен</string>
+    <string name="saf_folder_reset_summary">Забыть выбранную папку</string>
+    <string name="saf_folder_reset_title">Сбросить папку загрузок</string>
+    <string name="saf_folder_selected">Загрузки будут сохраняться в: %1$s</string>
+    <string name="fragment_title_removed">Удалённые</string>
+    <string name="removed_chip">Удалено</string>
+    <string name="removed_list_empty">Нет удалённых загрузок</string>
+    <string name="removed_list_empty_hint">Удалённые загрузки остаются здесь, пока вы не уберёте их из списка</string>
+    <string name="removed_no_url">Ссылка не сохранена</string>
+    <string name="removed_on">Удалено %1$s</string>
+    <string name="removed_remove">Убрать из списка</string>
+    <string name="removed_retry">Повторить</string>
+    <string name="add_download_num_pieces">Число частей</string>
+    <string name="add_download_replace_file_flag">Заменять существующий файл</string>
+    <string name="add_download_retry_flag">Повторять при ошибке</string>
+    <string name="add_download_uncompress_archive_flag">Распаковывать архив</string>
+    <string name="add_download_unmetered_only_flag">Только безлимитные сети</string>
+    <string name="androidx_startup" translatable="false">androidx.startup</string>
+    <string name="appbar_scrolling_view_behavior" translatable="false">com.google.android.material.appbar.AppBarLayout$ScrollingViewBehavior</string>
+    <string name="bottom_sheet_behavior" translatable="false">com.google.android.material.bottomsheet.BottomSheetBehavior</string>
+    <string name="character_counter_pattern" translatable="false">%1$d/%2$d</string>
+    <string name="drawer_category_is_expanded">Категория: список развёрнут</string>
+    <string name="drawer_category_selected_item">Категория: выбрано</string>
+    <string name="drawer_sorting_is_expanded">Сортировка: список развёрнут</string>
+    <string name="drawer_sorting_selected_item">Сортировка: выбрано</string>
+    <string name="drawer_status_is_expanded">Статус: список развёрнут</string>
+    <string name="drawer_status_selected_item">Статус: выбрано</string>
+    <string name="drawer_time_is_expanded">Время: список развёрнут</string>
+    <string name="drawer_time_selected_item">Время: выбрано</string>
+    <string name="error_a11y_label">Ошибка: неверно</string>
+    <string name="fab_transformation_scrim_behavior" translatable="false">com.google.android.material.transformation.FabTransformationScrimBehavior</string>
+    <string name="fab_transformation_sheet_behavior" translatable="false">com.google.android.material.transformation.FabTransformationSheetBehavior</string>
+    <string name="hide_bottom_view_on_scroll_behavior" translatable="false">com.google.android.material.behavior.HideBottomViewOnScrollBehavior</string>
+    <string name="m3_ref_typeface_brand_medium" translatable="false">sans-serif-medium</string>
+    <string name="m3_ref_typeface_brand_regular" translatable="false">sans-serif</string>
+    <string name="m3_ref_typeface_plain_medium" translatable="false">sans-serif-medium</string>
+    <string name="m3_ref_typeface_plain_regular" translatable="false">sans-serif</string>
+    <string name="m3_sys_motion_easing_emphasized" translatable="false">path(M 0,0 C 0.05, 0, 0.133333, 0.06, 0.166666, 0.4 C 0.208333, 0.82, 0.25, 1, 1, 1)</string>
+    <string name="m3_sys_motion_easing_emphasized_accelerate" translatable="false">cubic-bezier(0.3, 0, 0.8, 0.2)</string>
+    <string name="m3_sys_motion_easing_emphasized_decelerate" translatable="false">cubic-bezier(0.1, 0.7, 0.1, 1)</string>
+    <string name="m3_sys_motion_easing_emphasized_path_data" translatable="false">M 0,0 C 0.05, 0, 0.133333, 0.06, 0.166666, 0.4 C 0.208333, 0.82, 0.25, 1, 1, 1</string>
+    <string name="m3_sys_motion_easing_legacy" translatable="false">cubic-bezier(0.4, 0, 0.2, 1)</string>
+    <string name="m3_sys_motion_easing_legacy_accelerate" translatable="false">cubic-bezier(0.4, 0, 1, 1)</string>
+    <string name="m3_sys_motion_easing_legacy_decelerate" translatable="false">cubic-bezier(0, 0, 0.2, 1)</string>
+    <string name="m3_sys_motion_easing_linear" translatable="false">cubic-bezier(0, 0, 1, 1)</string>
+    <string name="m3_sys_motion_easing_standard" translatable="false">cubic-bezier(0.2, 0, 0, 1)</string>
+    <string name="m3_sys_motion_easing_standard_accelerate" translatable="false">cubic-bezier(0.3, 0, 1, 1)</string>
+    <string name="m3_sys_motion_easing_standard_decelerate" translatable="false">cubic-bezier(0, 0, 0, 1)</string>
+    <string name="material_clock_display_divider" translatable="false">:</string>
+    <string name="material_motion_easing_accelerated" translatable="false">cubic-bezier(0.4, 0.0, 1.0, 1.0)</string>
+    <string name="material_motion_easing_decelerated" translatable="false">cubic-bezier(0.0, 0.0, 0.2, 1.0)</string>
+    <string name="material_motion_easing_emphasized" translatable="false">path(M 0,0 C 0.05, 0, 0.133333, 0.06, 0.166666, 0.4 C 0.208333, 0.82, 0.25, 1, 1, 1)</string>
+    <string name="material_motion_easing_linear" translatable="false">cubic-bezier(0.0, 0.0, 1.0, 1.0)</string>
+    <string name="material_motion_easing_standard" translatable="false">cubic-bezier(0.4, 0.0, 0.2, 1.0)</string>
+    <string name="material_slider_range_end">Конец диапазона</string>
+    <string name="material_slider_range_start">Начало диапазона</string>
+    <string name="material_slider_value">Значение</string>
+    <string name="mtrl_checkbox_button_icon_path_checked" translatable="false">M14,18.2 11.4,15.6 10,17 14,21 22,13 20.6,11.6z</string>
+    <string name="mtrl_checkbox_button_icon_path_group_name" translatable="false">icon</string>
+    <string name="mtrl_checkbox_button_icon_path_indeterminate" translatable="false">M13.4,15 11,15 11,17 13.4,17 21,17 21,15z</string>
+    <string name="mtrl_checkbox_button_icon_path_name" translatable="false">icon path</string>
+    <string name="mtrl_checkbox_button_path_checked" translatable="false">M23,7H9C7.9,7,7,7.9,7,9v14c0,1.1,0.9,2,2,2h14c1.1,0,2-0.9,2-2V9C25,7.9,24.1,7,23,7z</string>
+    <string name="mtrl_checkbox_button_path_group_name" translatable="false">button</string>
+    <string name="mtrl_checkbox_button_path_name" translatable="false">button path</string>
+    <string name="mtrl_checkbox_button_path_unchecked" translatable="false">M23,7H9C7.9,7,7,7.9,7,9v14c0,1.1,0.9,2,2,2h14c1.1,0,2-0.9,2-2V9C25,7.9,24.1,7,23,7z M23,23H9V9h14V23z</string>
+    <string name="mtrl_checkbox_state_description_checked">Отмечено</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Отмечено частично</string>
+    <string name="mtrl_checkbox_state_description_unchecked">Не отмечено</string>
+    <string name="mtrl_exceed_max_badge_number_suffix" translatable="false">%1$d%2$s</string>
+    <string name="mtrl_picker_announce_current_range_selection">Выбор начальной даты: %1$s — выбор конечной даты: %2$s</string>
+    <string name="mtrl_picker_announce_current_selection_none">нет</string>
+    <string name="mtrl_picker_end_date_description">Дата окончания %1$s</string>
+    <string name="mtrl_picker_navigate_to_current_year_description">Перейти к текущему году %1$d</string>
+    <string name="mtrl_picker_start_date_description">Дата начала %1$s</string>
+    <string name="mtrl_picker_today_description">Сегодня %1$s</string>
+    <string name="mtrl_switch_thumb_group_name" translatable="false">circle_group</string>
+    <string name="mtrl_switch_thumb_path_checked" translatable="false">M4,16 A12,12 0 0,1 16,4 H16 A12,12 0 0,1 16,28 H16 A12,12 0 0,1 4,16</string>
+    <string name="mtrl_switch_thumb_path_morphing" translatable="false">M0,16 A11,11 0 0,1 11,5 H21 A11,11 0 0,1 21,27 H11 A11,11 0 0,1 0,16</string>
+    <string name="mtrl_switch_thumb_path_name" translatable="false">circle</string>
+    <string name="mtrl_switch_thumb_path_pressed" translatable="false">M2,16 A14,14 0 0,1 16,2 H16 A14,14 0 0,1 16,30 H16 A14,14 0 0,1 2,16</string>
+    <string name="mtrl_switch_thumb_path_unchecked" translatable="false">M8,16 A8,8 0 0,1 16,8 H16 A8,8 0 0,1 16,24 H16 A8,8 0 0,1 8,16</string>
+    <string name="mtrl_switch_track_decoration_path" translatable="false">M1,16 A15,15 0 0,1 16,1 H36 A15,15 0 0,1 36,31 H16 A15,15 0 0,1 1,16</string>
+    <string name="mtrl_switch_track_path" translatable="false">M0,16 A16,16 0 0,1 16,0 H36 A16,16 0 0,1 36,32 H16 A16,16 0 0,1 0,16</string>
+    <string name="path_password_eye" translatable="false">M12,4.5C7,4.5 2.73,7.61 1,12c1.73,4.39 6,7.5 11,7.5s9.27,-3.11 11,-7.5c-1.73,-4.39 -6,-7.5 -11,-7.5zM12,17c-2.76,0 -5,-2.24 -5,-5s2.24,-5 5,-5 5,2.24 5,5 -2.24,5 -5,5zM12,9c-1.66,0 -3,1.34 -3,3s1.34,3 3,3 3,-1.34 3,-3 -1.34,-3 -3,-3z</string>
+    <string name="path_password_eye_mask_strike_through" translatable="false">M2,4.27 L19.73,22 L22.27,19.46 L4.54,1.73 L4.54,1 L23,1 L23,23 L1,23 L1,4.27 Z</string>
+    <string name="path_password_eye_mask_visible" translatable="false">M2,4.27 L2,4.27 L4.54,1.73 L4.54,1.73 L4.54,1 L23,1 L23,23 L1,23 L1,4.27 Z</string>
+    <string name="path_password_strike_through" translatable="false">M3.27,4.27 L19.74,20.74</string>
+    <string name="path_pause" translatable="false">M11,10 L17,10 17,26 11,26 M20,10 L26,10 26,26 20,26</string>
+    <string name="path_play" translatable="false">M11,10 L18,13.74 18,22.28 11,26 M18,13.74 L26,18 26,18 18,22.28</string>
+    <string name="pref_key_ask_disable_battery_optimization" translatable="false">pref_key_ask_disable_battery_optimization</string>
+    <string name="pref_key_ask_notification_permission" translatable="false">pref_key_ask_notification_permission</string>
+    <string name="pref_key_auto_connect" translatable="false">pref_key_auto_connect</string>
+    <string name="pref_key_autostart" translatable="false">pref_key_autostart</string>
+    <string name="pref_key_battery_control" translatable="false">pref_key_battery_control</string>
+    <string name="pref_key_browser_allow_java_script" translatable="false">pref_key_browser_allow_java_script</string>
+    <string name="pref_key_browser_allow_popup_windows" translatable="false">pref_key_browser_allow_popup_windows</string>
+    <string name="pref_key_browser_bottom_address_bar" translatable="false">pref_key_browser_bottom_address_bar</string>
+    <string name="pref_key_browser_disable_from_system" translatable="false">pref_key_browser_disable_from_system</string>
+    <string name="pref_key_browser_do_not_track" translatable="false">pref_key_browser_do_not_track</string>
+    <string name="pref_key_browser_enable_caching" translatable="false">pref_key_browser_enable_caching</string>
+    <string name="pref_key_browser_enable_cookies" translatable="false">pref_key_browser_enable_cookies</string>
+    <string name="pref_key_browser_hide_menu_icon" translatable="false">pref_key_browser_hide_menu_icon</string>
+    <string name="pref_key_browser_launcher_icon" translatable="false">pref_key_browser_launcher_icon</string>
+    <string name="pref_key_browser_search_engine" translatable="false">pref_key_browser_search_engine</string>
+    <string name="pref_key_browser_start_page" translatable="false">pref_key_browser_start_page</string>
+    <string name="pref_key_cpu_do_not_sleep" translatable="false">pref_key_cpu_do_not_sleep</string>
+    <string name="pref_key_custom_battery_control" translatable="false">pref_key_custom_battery_control</string>
+    <string name="pref_key_custom_battery_control_value" translatable="false">pref_key_custom_battery_control_value</string>
+    <string name="pref_key_delete_file_if_error" translatable="false">pref_key_delete_file_if_error</string>
+    <string name="pref_key_download_only_when_charging" translatable="false">pref_key_download_only_when_charging</string>
+    <string name="pref_key_enable_roaming" translatable="false">pref_key_enable_roaming</string>
+    <string name="pref_key_filemanager_last_dir" translatable="false">pref_key_filemanager_last_dir</string>
+    <string name="pref_key_finish_notify" translatable="false">pref_key_finish_notify</string>
+    <string name="pref_key_led_indicator_color_notify" translatable="false">pref_key_led_indicator_color_notify</string>
+    <string name="pref_key_led_indicator_notify" translatable="false">pref_key_led_indicator_notify</string>
+    <string name="pref_key_max_active_downloads" translatable="false">pref_key_max_active_downloads</string>
+    <string name="pref_key_max_download_retries" translatable="false">pref_key_max_download_retries</string>
+    <string name="pref_key_move_after_download" translatable="false">pref_key_move_after_download</string>
+    <string name="pref_key_move_after_download_in" translatable="false">pref_key_move_after_download_in</string>
+    <string name="pref_key_notify_sound" translatable="false">pref_key_notify_sound</string>
+    <string name="pref_key_pending_notify" translatable="false">pref_key_pending_notify</string>
+    <string name="pref_key_play_sound_notify" translatable="false">pref_key_play_sound_notify</string>
+    <string name="pref_key_preallocate_disk_space" translatable="false">pref_key_preallocate_disk_space</string>
+    <string name="pref_key_progress_notify" translatable="false">pref_key_progress_notify</string>
+    <string name="pref_key_replace_duplicate_downloads" translatable="false">pref_key_replace_duplicate_downloads</string>
+    <string name="pref_key_save_downloads_in" translatable="false">pref_key_save_downloads_in</string>
+    <string name="pref_key_speed_limit" translatable="false">pref_key_speed_limit</string>
+    <string name="pref_key_theme" translatable="false">pref_key_theme</string>
+    <string name="pref_key_timeout" translatable="false">pref_key_timeout</string>
+    <string name="pref_key_umnetered_connections_only" translatable="false">pref_key_umnetered_connections_only</string>
+    <string name="pref_key_user_agent" translatable="false">pref_key_user_agent</string>
+    <string name="pref_key_vibration_notify" translatable="false">pref_key_vibration_notify</string>
+    <string name="pref_theme_black_value" translatable="false">2</string>
+    <string name="pref_theme_dark_value" translatable="false">1</string>
+    <string name="pref_theme_light_value" translatable="false">0</string>
+    <string name="referer">HTTP Referer</string>
+    <string name="searchbar_scrolling_view_behavior" translatable="false">com.google.android.material.search.SearchBar$ScrollingViewBehavior</string>
+    <string name="searchview_clear_text_content_description">Очистить текст</string>
+    <string name="searchview_navigation_content_description">Назад</string>
+    <string name="side_sheet_accessibility_pane_title">Боковая панель</string>
+    <string name="side_sheet_behavior" translatable="false">com.google.android.material.sidesheet.SideSheetBehavior</string>
+</resources>

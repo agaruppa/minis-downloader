@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/coordinator_layout"
+    android:tag="layout/activity_browser_bookmarks_0"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <com.google.android.material.appbar.AppBarLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <androidx.appcompat.widget.Toolbar
+            android:theme="@style/ThemeOverlay.MaterialComponents.ActionBar"
+            android:id="@+id/toolbar"
+            android:background="?attr/toolbarColor"
+            android:focusable="true"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:minHeight="?attr/actionBarSize"
+            android:transitionName="actionBar"
+            android:elevation="@dimen/toolbar_elevation"
+            app:popupTheme="?attr/popupTheme"/>
+    </com.google.android.material.appbar.AppBarLayout>
+    <com.tachibana.downloader.ui.customview.EmptyRecyclerView
+        android:id="@+id/bookmarks_list"
+        android:focusable="true"
+        android:scrollbars="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior"/>
+    <TextView
+        android:textAppearance="@style/TextAppearance.MaterialComponents.Headline4"
+        android:textSize="20sp"
+        android:gravity="center"
+        android:id="@+id/empty_view_bookmarks_list"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:text="@string/bookmarks_list_empty"/>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

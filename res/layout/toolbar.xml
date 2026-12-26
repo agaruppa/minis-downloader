@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.Toolbar xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:theme="@style/ThemeOverlay.MaterialComponents.ActionBar"
+    android:id="@+id/toolbar"
+    android:background="?attr/toolbarColor"
+    android:focusable="true"
+    android:layout_width="match_parent"
+    android:layout_height="?attr/actionBarSize"
+    android:minHeight="?attr/actionBarSize"
+    android:transitionName="actionBar"
+    android:elevation="@dimen/toolbar_elevation"
+    app:layout_scrollFlags="enterAlways"
+    app:popupTheme="?attr/popupTheme"/>

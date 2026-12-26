@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="browser_bookmark_delete_failed">
+        <item quantity="one">पृष्टस्मृति हटाने में विफल</item>
+        <item quantity="other">पृष्टस्मृतियाँ हटाने में विफल</item>
+    </plurals>
+    <plurals name="browser_bookmark_deleted">
+        <item quantity="one">पृष्टस्मृति हटा दिया गया</item>
+        <item quantity="other">पृष्टस्मृतियाँ हटा दिया गया</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d नई सूचनाएं</item>
+        <item quantity="other">%d नई सूचनाएं</item>
+    </plurals>
+</resources>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="browser_bookmark_delete_failed">
+        <item quantity="zero">فشل في حذف الإشارات المرجعية</item>
+        <item quantity="one">فشل في حذف إشارة مرجعية واحدة</item>
+        <item quantity="two">فشل في حذف الإشارات المرجعية</item>
+        <item quantity="few">فشل في حذف الإشارات المرجعية</item>
+        <item quantity="many">فشل في حذف الإشارات المرجعية</item>
+        <item quantity="other">فشل في حذف الإشارات المرجعية</item>
+    </plurals>
+    <plurals name="browser_bookmark_deleted">
+        <item quantity="zero">لم يتم حذف أي إشارة مرجعية</item>
+        <item quantity="one">تم حذف إشارة المرجعية واحدة</item>
+        <item quantity="two">تم حذف إشاراتان مرجعية</item>
+        <item quantity="few">تم حذف الإشارات المرجعية</item>
+        <item quantity="many">تم حذف العديد من الإشارات الرجعية</item>
+        <item quantity="other">تم حذف الإشارة المرجعية</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="zero">%d إشعار جديد</item>
+        <item quantity="one">إشعار جديد واحد (%d)</item>
+        <item quantity="two">إشعاران جديدان (%d)</item>
+        <item quantity="few">%d إشعارات جديدة</item>
+        <item quantity="many">%d إشعارًا جديدًا</item>
+        <item quantity="other">%d إشعار جديد</item>
+    </plurals>
+    <plurals name="unable_sharing">
+        <item quantity="zero">لا يمكن مشاركة الملف.</item>
+        <item quantity="one">لا يمكن مشاركة الملف.</item>
+        <item quantity="two">لا يمكن مشاركة الملف.</item>
+        <item quantity="few">لا يمكن مشاركة الملف.</item>
+        <item quantity="many">لا يمكن مشاركة الملفات.</item>
+        <item quantity="other">لا يمكن مشاركة الملفات.</item>
+    </plurals>
+</resources>

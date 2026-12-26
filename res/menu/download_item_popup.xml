@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/open_details_menu"
+        android:title="@string/download_details"
+        app:showAsAction="never"/>
+    <item
+        android:id="@+id/redownload_menu"
+        android:title="@string/redownload"
+        app:showAsAction="never"/>
+    <item
+        android:id="@+id/share_menu"
+        android:title="@string/share"
+        app:showAsAction="never"/>
+    <item
+        android:id="@+id/share_url_menu"
+        android:title="@string/share_url"
+        app:showAsAction="never"/>
+    <item
+        android:id="@+id/delete_menu"
+        android:title="@string/delete"
+        app:showAsAction="never"/>
+</menu>

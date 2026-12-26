@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="browser_bookmark_delete_failed">
+        <item quantity="one">Yer imi silinemedi</item>
+        <item quantity="other">Yer imleri silinemedi</item>
+    </plurals>
+    <plurals name="browser_bookmark_deleted">
+        <item quantity="one">Yer imi silindi</item>
+        <item quantity="other">Yer imleri silindi</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d yeni bildirim</item>
+        <item quantity="other">%d yeni bildirim</item>
+    </plurals>
+    <plurals name="unable_sharing">
+        <item quantity="one">Dosya paylaşılamıyor.</item>
+        <item quantity="other">Dosyalar paylaşılamıyor.</item>
+    </plurals>
+</resources>

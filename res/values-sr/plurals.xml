@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="browser_bookmark_delete_failed">
+        <item quantity="one">Неуспешно брисање забелешке</item>
+        <item quantity="few">Неуспешно брисање забелешки</item>
+        <item quantity="other">Неуспешно брисање забелешки</item>
+    </plurals>
+    <plurals name="browser_bookmark_deleted">
+        <item quantity="one">Забелешка избрисана</item>
+        <item quantity="few">Забелешке избрисане</item>
+        <item quantity="other">Забелешке избрисане</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d ново обавештење</item>
+        <item quantity="few">%d нова обавештења</item>
+        <item quantity="other">%d нових обавештења</item>
+    </plurals>
+</resources>

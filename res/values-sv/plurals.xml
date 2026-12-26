@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="browser_bookmark_delete_failed">
+        <item quantity="one">Lyckades inte ta bort bokmärke</item>
+        <item quantity="other">Lyckades inte ta bort bokmärken</item>
+    </plurals>
+    <plurals name="browser_bookmark_deleted">
+        <item quantity="one">Bokmärke borttaget</item>
+        <item quantity="other">Bokmärken borttagna</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d ny avisering</item>
+        <item quantity="other">%d nya aviseringar</item>
+    </plurals>
+</resources>

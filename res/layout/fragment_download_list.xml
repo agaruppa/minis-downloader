@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:tag="layout/fragment_download_list_0"
+    android:fitsSystemWindows="true"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <com.tachibana.downloader.ui.customview.EmptyRecyclerView
+        android:scrollbarStyle="outsideOverlay"
+        android:id="@+id/download_list"
+        android:paddingTop="8dp"
+        android:paddingBottom="112dp"
+        android:focusable="true"
+        android:scrollbars="vertical"
+        android:clipToPadding="false"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+    <LinearLayout
+        android:gravity="center"
+        android:orientation="vertical"
+        android:id="@+id/empty_view_download_list"
+        android:paddingBottom="64dp"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:paddingStart="32dp"
+        android:paddingEnd="32dp">
+        <ImageView
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:layout_marginBottom="12dp"
+            android:src="@drawable/ic_file_download_menu_24dp"
+            android:contentDescription="@null"
+            app:tint="?attr/colorOnSurfaceVariant"/>
+        <TextView
+            android:id="@+id/empty_view_download_list_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/download_list_empty"
+            style="@style/BaseTheme.EmptyStateTitle"/>
+        <TextView
+            android:id="@+id/empty_view_download_list_hint"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/download_list_empty_hint"
+            style="@style/BaseTheme.EmptyStateHint"/>
+    </LinearLayout>
+</FrameLayout>

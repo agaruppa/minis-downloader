@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="browser_bookmark_delete_failed">
+        <item quantity="one">Nepodarilo sa odstrániť záložku</item>
+        <item quantity="few">Nepodarilo sa odstrániť záložky</item>
+        <item quantity="many">Nepodarilo sa odstrániť záložiek</item>
+        <item quantity="other">Nepodarilo sa odstrániť záložiek</item>
+    </plurals>
+    <plurals name="browser_bookmark_deleted">
+        <item quantity="one">Záložka odstránená</item>
+        <item quantity="few">Záložky odstránené</item>
+        <item quantity="many">Záložiek odstránených</item>
+        <item quantity="other">Záložiek odstránených</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d nové upozornenie</item>
+        <item quantity="few">%d nové upozornenia</item>
+        <item quantity="many">%d new notifications</item>
+        <item quantity="other">%d nových upozornení</item>
+    </plurals>
+    <plurals name="unable_sharing">
+        <item quantity="one">Súbor nie je možné zdieľať.</item>
+        <item quantity="few">Súbory nie je možné zdieľať.</item>
+        <item quantity="many">Súbory nie je možné zdieľať.</item>
+        <item quantity="other">Súbory nie je možné zdieľať.</item>
+    </plurals>
+</resources>

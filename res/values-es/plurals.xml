@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="browser_bookmark_delete_failed">
+        <item quantity="one">Error al borrar marcador</item>
+        <item quantity="other">Error al borrar marcadores</item>
+    </plurals>
+    <plurals name="browser_bookmark_deleted">
+        <item quantity="one">Marcador borrado</item>
+        <item quantity="other">Marcadores borrados</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d notificación nueva</item>
+        <item quantity="other">%d notificaciones nuevas</item>
+    </plurals>
+    <plurals name="unable_sharing">
+        <item quantity="one">El archivo no se puede compartir.</item>
+        <item quantity="other">Los archivos no se pueden compartir.</item>
+    </plurals>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="browser_bookmark_delete_failed">
+        <item quantity="one">Не удалось удалить закладку</item>
+        <item quantity="few">Не удалось удалить закладки</item>
+        <item quantity="many">Не удалось удалить закладки</item>
+        <item quantity="other">Не удалось удалить закладки</item>
+    </plurals>
+    <plurals name="browser_bookmark_deleted">
+        <item quantity="one">Закладка удалена</item>
+        <item quantity="few">Закладки удалены</item>
+        <item quantity="many">Закладки удалены</item>
+        <item quantity="other">Закладки удалены</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d новое уведомление</item>
+        <item quantity="few">%d новых уведомления</item>
+        <item quantity="many">%d новых уведомлений</item>
+        <item quantity="other">%d нового уведомления</item>
+    </plurals>
+    <plurals name="unable_sharing">
+        <item quantity="one">Невозможно поделится файлом.</item>
+        <item quantity="few">Невозможно поделится файлами.</item>
+        <item quantity="many">Невозможно поделится файлами.</item>
+        <item quantity="other">Невозможно поделится файлами.</item>
+    </plurals>
+</resources>

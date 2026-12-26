@@ -1,0 +1,8 @@
+Minis Downloader (DM) is a free, open-source download manager for Android from Minis App Suite.
+
+Features:
+- Multi-threaded background downloads with pause/resume, queue management, and speed limits
+- Remote control by AI agents via MCP / local HTTP JSON API on 127.0.0.1 with Bearer token authentication
+- Unified Minis App Suite design and 2-level settings hub (Light, Dark, and AMOLED Black themes)
+- Modern Android Storage Access Framework (SAF) support, battery control, and built-in browser
+- Licensed under GNU GPL-3.0-only (based on Download Navi, reworked and maintained by agaruppa)

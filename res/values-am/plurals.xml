@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="browser_bookmark_delete_failed">
+        <item quantity="one">ዕልባቱን መሰረዝ አልተሳካም</item>
+        <item quantity="other">ዕልባቶችን መሰረዝ አልተሳካም</item>
+    </plurals>
+    <plurals name="browser_bookmark_deleted">
+        <item quantity="one">እልባት ተሰርዟል</item>
+        <item quantity="other">ዕልባቶች ተሰርዘዋል</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d አዲስ ማሳወቂያዎች</item>
+        <item quantity="other">%d አዲስ ማሳወቂያዎች</item>
+    </plurals>
+</resources>

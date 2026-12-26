@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+    <Preference
+        android:persistent="false"
+        android:title="@string/pref_header_appearance"
+        android:key="AppearanceSettingsFragment"/>
+    <Preference
+        android:persistent="false"
+        android:title="@string/pref_header_behavior"
+        android:key="BehaviorSettingsFragment"/>
+    <Preference
+        android:persistent="false"
+        android:title="@string/pref_header_limitations"
+        android:key="LimitationsSettingsFragment"/>
+    <Preference
+        android:persistent="false"
+        android:title="@string/pref_header_storage"
+        android:key="StorageSettingsFragment"/>
+    <Preference
+        android:persistent="false"
+        android:title="@string/pref_header_browser"
+        android:key="BrowserSettingsFragment"/>
+    <Preference
+        android:persistent="false"
+        android:title="@string/pref_header_remote_control"
+        android:key="ControlSettingsFragment"/>
+</PreferenceScreen>

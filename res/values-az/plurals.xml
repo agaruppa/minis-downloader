@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="browser_bookmark_delete_failed">
+        <item quantity="one">Əlfəcin silinmədi</item>
+        <item quantity="other">Əlfəcinlər silinmədi</item>
+    </plurals>
+    <plurals name="browser_bookmark_deleted">
+        <item quantity="one">Əlfəcin silindi</item>
+        <item quantity="other">Əlfəcinlər silindi</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d yeni bildiriş</item>
+        <item quantity="other">%d yeni bildiriş</item>
+    </plurals>
+    <plurals name="unable_sharing">
+        <item quantity="one">Fayl paylaşıla bilməz.</item>
+        <item quantity="other">Fayllar paylaşıla bilməz.</item>
+    </plurals>
+</resources>

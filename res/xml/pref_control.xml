@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+    <SwitchPreferenceCompat
+        android:persistent="false"
+        android:title="@string/pref_control_enabled_title"
+        android:key="@string/pref_key_control_enabled"
+        android:summary="@string/pref_control_enabled_summary"/>
+    <EditTextPreference
+        android:persistent="false"
+        android:title="@string/pref_control_port_title"
+        android:key="@string/pref_key_control_port"
+        android:inputType="numberDecimal"/>
+    <Preference
+        android:persistent="false"
+        android:title="@string/pref_control_token_title"
+        android:key="@string/pref_key_control_token"/>
+    <Preference
+        android:persistent="false"
+        android:title="@string/pref_control_regenerate_token_title"
+        android:key="@string/pref_key_control_regenerate_token"
+        android:summary="@string/pref_control_regenerate_token_summary"/>
+</PreferenceScreen>

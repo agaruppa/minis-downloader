@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="browser_bookmark_deleted">
+        <item quantity="one">புத்தகக்குறி நீக்கப்பட்டது</item>
+        <item quantity="other">புத்தகக்குறிப்புகள் நீக்கப்பட்டது</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d புதிய அறிவிப்பு</item>
+        <item quantity="other">%d புதிய அறிவிப்புகள்</item>
+    </plurals>
+    <plurals name="unable_sharing">
+        <item quantity="one">கோப்பைப் பகிர முடியாது.</item>
+        <item quantity="other">கோப்புகளைப் பகிர முடியாது.</item>
+    </plurals>
+</resources>

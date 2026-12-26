@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:orientation="horizontal"
+    android:fitsSystemWindows="true"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <RelativeLayout
+        android:layout_width="@dimen/navigation_drawer_width"
+        android:layout_height="match_parent">
+        <include layout="@layout/toolbar"/>
+        <com.google.android.material.navigation.NavigationView
+            android:id="@+id/navigation_view"
+            android:background="?attr/backgroundDialog"
+            android:focusable="true"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_below="@+id/toolbar"
+            app:elevation="0dp">
+            <include layout="@layout/main_drawer_content"/>
+        </com.google.android.material.navigation.NavigationView>
+    </RelativeLayout>
+    <RelativeLayout
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent">
+        <View
+            android:id="@+id/toolbar_divider"
+            android:background="?attr/statusBarColor"
+            android:layout_width="1dp"
+            android:layout_height="?attr/actionBarSize"/>
+        <View
+            android:id="@+id/content_divider"
+            android:background="?attr/divider"
+            android:layout_width="1dp"
+            android:layout_height="match_parent"
+            android:layout_below="@+id/toolbar_divider"/>
+    </RelativeLayout>
+    <include layout="@layout/content_main"/>
+</LinearLayout>

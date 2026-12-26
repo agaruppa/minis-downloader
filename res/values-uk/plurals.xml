@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="browser_bookmark_delete_failed">
+        <item quantity="one">Не вдалося видалити закладку</item>
+        <item quantity="few">Не вдалося видалити закладки</item>
+        <item quantity="many">Не вдалося видалити закладок</item>
+        <item quantity="other">Не вдалося видалити закладки</item>
+    </plurals>
+    <plurals name="browser_bookmark_deleted">
+        <item quantity="one">Закладку видалено</item>
+        <item quantity="few">Закладки видалено</item>
+        <item quantity="many">Закладок видалено</item>
+        <item quantity="other">Закладки видалено</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d нове сповіщення</item>
+        <item quantity="few">%d нові сповіщення</item>
+        <item quantity="many">%d нових сповіщень</item>
+        <item quantity="other">%d нового сповіщення</item>
+    </plurals>
+    <plurals name="unable_sharing">
+        <item quantity="one">Неможливо поділитися файлом.</item>
+        <item quantity="few">Неможливо поділитися файлами.</item>
+        <item quantity="many">Неможливо поділитися файлами.</item>
+        <item quantity="other">Неможливо поділитися файлами.</item>
+    </plurals>
+</resources>

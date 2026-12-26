@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+    <Preference
+        android:persistent="false"
+        android:title="@string/pref_save_downloads_in_title"
+        android:key="@string/pref_key_save_downloads_in"/>
+    <Preference
+        android:persistent="false"
+        android:title="@string/saf_folder_reset_title"
+        android:summary="@string/saf_folder_reset_summary"
+        android:key="reset_downloads_dir"/>
+    <SwitchPreferenceCompat
+        android:persistent="false"
+        android:title="@string/pref_delete_file_if_error_title"
+        android:key="@string/pref_key_delete_file_if_error"/>
+    <SwitchPreferenceCompat
+        android:persistent="false"
+        android:title="@string/pref_preallocate_disk_space_title"
+        android:key="@string/pref_key_preallocate_disk_space"
+        android:summary="@string/pref_preallocate_disk_space_summary"/>
+    <PreferenceCategory android:title="@string/pref_move_after_download_title">
+        <SwitchPreferenceCompat
+            android:persistent="false"
+            android:title="@string/pref_move_after_download_title"
+            android:key="@string/pref_key_move_after_download"/>
+        <Preference
+            android:persistent="false"
+            android:title="@string/pref_move_after_download_in_title"
+            android:key="@string/pref_key_move_after_download_in"
+            android:dependency="@string/pref_key_move_after_download"/>
+    </PreferenceCategory>
+</PreferenceScreen>

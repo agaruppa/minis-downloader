@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="browser_bookmark_delete_failed">
+        <item quantity="other">Xoá dấu trang thất bại</item>
+    </plurals>
+    <plurals name="browser_bookmark_deleted">
+        <item quantity="other">Đã xoá dấu trang</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d thông báo mới</item>
+        <item quantity="other">%d thông báo mới</item>
+    </plurals>
+    <plurals name="unable_sharing">
+        <item quantity="other">Tệp không thể được chia sẻ.</item>
+    </plurals>
+</resources>
