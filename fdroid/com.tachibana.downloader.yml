@@ -1,0 +1,34 @@
+Categories:
+  - Internet
+License: GPL-3.0-only
+AuthorName: agaruppa
+AuthorEmail: agaruppa@users.noreply.github.com
+SourceCode: https://github.com/agaruppa/minis-downloader
+IssueTracker: https://github.com/agaruppa/minis-downloader/issues
+WebSite: https://agaruppa.github.io/fdroid/#minis-downloader
+AutoName: Minis Downloader
+Summary: Open-source Android download manager with remote AI agent control via MCP
+Description: |-
+    Minis Downloader (DM) is a free, open-source Android download manager in the
+    unified Minis App Suite design.
+
+    Features:
+    * Multi-threaded background downloads with pause/resume, queue & speed limits
+    * Remote control by AI agents via MCP / local HTTP JSON API on 127.0.0.1 with Bearer token
+    * Unified 2-level Minis settings hub (Light, Dark, AMOLED Black themes)
+    * Android Storage Access Framework (SAF) directory selection, battery & Wi-Fi rules
+    * Built-in browser with bookmarks and ad blocking
+
+    Licensed under GNU GPL-3.0-only (based on Download Navi, reworked and maintained by agaruppa).
+RepoType: git
+Repo: https://github.com/agaruppa/minis-downloader.git
+Binaries: https://github.com/agaruppa/minis-downloader/releases/download/v%v/DM-%v.apk
+AllowedAPKSigningKeys: 7584343b8a5c369c103b37d834d1ccb9f7f02c951b693caafa25e11051e6bf1d
+Builds:
+  - versionName: 2.2
+    versionCode: 19
+    commit: c04b18f5e34173e1cb7581fe5ad60589a66ce7bf
+AutoUpdateMode: Version
+UpdateCheckMode: Tags ^v[0-9]+\.[0-9]+(\.[0-9]+)?$
+CurrentVersion: 2.2
+CurrentVersionCode: 19
