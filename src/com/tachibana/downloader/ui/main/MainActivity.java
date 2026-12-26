@@ -219,6 +219,10 @@ public class MainActivity extends AppCompatActivity {
         android.content.res.ColorStateList navColors = new android.content.res.ColorStateList(
                 new int[][]{ new int[]{ android.R.attr.state_checked }, new int[0] },
                 new int[]{ accentColor, idleColor });
+        bottomNavigationView.setItemActiveIndicatorEnabled(false);
+        int navPad = Math.round(10 * getResources().getDisplayMetrics().density);
+        bottomNavigationView.setItemPaddingTop(navPad);
+        bottomNavigationView.setItemPaddingBottom(navPad);
         bottomNavigationView.setItemIconTintList(navColors);
         bottomNavigationView.setItemTextColor(navColors);
         bottomNavigationView.setOnItemSelectedListener(new com.google.android.material.navigation.NavigationBarView.OnItemSelectedListener() { // DM nav listener
