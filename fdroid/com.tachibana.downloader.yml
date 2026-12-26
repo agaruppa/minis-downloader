@@ -34,7 +34,10 @@ Builds:
   - versionName: "2.2.2"
     versionCode: 21
     commit: e5a5be02928e2319e55c06fe237273d8f0763814
+  - versionName: "2.2.3"
+    versionCode: 22
+    commit: e5d0a056a73ae95c61355a2af865b9b878169261
 AutoUpdateMode: Version
 UpdateCheckMode: Tags ^v[0-9]+\.[0-9]+(\.[0-9]+)?$
-CurrentVersion: "2.2.2"
-CurrentVersionCode: 21
+CurrentVersion: "2.2.3"
+CurrentVersionCode: 22
